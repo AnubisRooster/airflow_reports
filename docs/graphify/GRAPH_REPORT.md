@@ -1,4 +1,4 @@
-# Graph Report - airflow_reports  (2026-12-15)
+# Graph Report - airflow_reports  (2026-12-21)
 
 ## Corpus Check
 - Corpus is ~17,009 words - fits in a single context window. You may not need a graph.
